@@ -1,0 +1,39 @@
+# ===============================
+# FILE SENSITIF (WAJIB DIHINDARI)
+# ===============================
+config.php
+.env
+
+# Database lokal
+data.db
+*.db
+*.sqlite
+*.sqlite3
+
+# ===============================
+# CACHE & LOG
+# ===============================
+*.log
+cache/
+tmp/
+
+# ===============================
+# OS & EDITOR FILES
+# ===============================
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# ===============================
+# DEPENDENCY (jika nanti pakai)
+# ===============================
+vendor/
+
+# ===============================
+# BUILD / TEMP
+# ===============================
+node_modules/
+dist/
